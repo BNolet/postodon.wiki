@@ -1,5 +1,3 @@
-# Basic Setup
-
 Before you start, you'll want to set up a Mastodon account that you can use for testing. Preferably this would be an account on botsin.space, seeing as that's the most popular instance in the Fediverse for bots (that I know of). You'll have to request an account as registrations are restricted. There are other bot-friendly instances of Mastodon, though they'll likely also have an approval requirement as well for new accounts.
 
 Once you have a Mastodon account set up on a bot-friendly instance, follow the instructions below to get started.
